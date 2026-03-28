@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berenice Pérez | Network Security</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <span class="logo">bpe<span class="accent">//</span>sec</span>
+    <ul>
+      <li><a href="#about">Sobre mí</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Proyectos</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="tag">Network &amp; Cloud Security Engineer</p>
+      <h1>Berenice Pérez<br /><span class="accent">Network Security Engineer</span></h1>
+      <p class="sub">Especialista en seguridad perimetral, AWS Security y arquitecturas de red con Cisco y Fortinet.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">Ver proyectos</a>
+        <a href="#contact" class="btn-ghost">Contacto</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="grid-bg"></div>
+      <div class="badge-float">
+        <span class="dot"></span> Sistemas monitoreados: <strong>24/7</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container two-col">
+      <div>
+        <p class="section-label">Sobre mí</p>
+        <h2>Enfocada en defensa,<br />diseñada para escalar.</h2>
+        <p>Soy Berenice Pérez, profesional en ciberseguridad con experiencia en diseño e implementación de arquitecturas de red seguras. Trabajo con entornos híbridos, protegiendo tanto infraestructura on-premise como cargas de trabajo en la nube.</p>
+        <p>Mi enfoque combina la solidez del perimetral físico con la flexibilidad y escala de AWS, asegurando visibilidad y control en cada capa.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card"><span class="stat-num">5+</span><span>Años de experiencia</span></div>
+        <div class="stat-card"><span class="stat-num">AWS</span><span>Security Specialty</span></div>
+        <div class="stat-card"><span class="stat-num">Cisco</span><span>CCNA / Firepower</span></div>
+        <div class="stat-card"><span class="stat-num">Fortinet</span><span>NSE 4 / FortiGate</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <p class="section-label">Habilidades</p>
+      <h2>Stack técnico</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3><span class="accent">//</span> Seguridad Perimetral</h3>
+          <ul>
+            <li>Cisco ASA / Firepower (FTD)</li>
+            <li>Fortinet FortiGate / FortiManager</li>
+            <li>VPN Site-to-Site &amp; Remote Access</li>
+            <li>IDS/IPS, NAT, ACLs</li>
+            <li>SD-WAN con Fortinet</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3><span class="accent">//</span> AWS Security</h3>
+          <ul>
+            <li>AWS IAM, SCPs, Organizations</li>
+            <li>AWS WAF, Shield, GuardDuty</li>
+            <li>Security Hub, CloudTrail, Config</li>
+            <li>VPC, Security Groups, NACLs</li>
+            <li>AWS Network Firewall</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3><span class="accent">//</span> Network Security</h3>
+          <ul>
+            <li>Segmentación de red y VLANs</li>
+            <li>Zero Trust Architecture</li>
+            <li>Análisis de tráfico (Wireshark)</li>
+            <li>SIEM / Log Management</li>
+            <li>Hardening de dispositivos</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <p class="section-label">Proyectos</p>
+      <h2>Casos de trabajo</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-tag">AWS Security</div>
+          <h3>Arquitectura Zero Trust en AWS</h3>
+          <p>Diseño e implementación de arquitectura Zero Trust para entorno multi-cuenta usando AWS Organizations, SCPs, IAM Identity Center y Network Firewall.</p>
+          <div class="project-tech">
+            <span>AWS IAM</span><span>Network Firewall</span><span>GuardDuty</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-tag">Fortinet</div>
+          <h3>Migración perimetral a FortiGate</h3>
+          <p>Migración de firewall legacy a FortiGate HA con políticas granulares, SD-WAN y monitoreo centralizado vía FortiManager y FortiAnalyzer.</p>
+          <div class="project-tech">
+            <span>FortiGate</span><span>FortiManager</span><span>SD-WAN</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-tag">Cisco</div>
+          <h3>Segmentación de red corporativa</h3>
+          <p>Diseño de arquitectura de red segmentada con VLANs, 802.1X y Cisco ISE para control de acceso basado en identidad en entorno empresarial.</p>
+          <div class="project-tech">
+            <span>Cisco ISE</span><span>802.1X</span><span>VLANs</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-tag">Híbrido</div>
+          <h3>Conectividad híbrida segura</h3>
+          <p>Implementación de VPN Site-to-Site entre on-premise (Cisco ASA) y AWS VPC con monitoreo de tráfico y alertas automatizadas vía CloudWatch.</p>
+          <div class="project-tech">
+            <span>Cisco ASA</span><span>AWS VPN</span><span>CloudWatch</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-alt">
+    <div class="container contact-wrap">
+      <p class="section-label">Contacto</p>
+      <h2>¿Hablamos?</h2>
+      <p>Disponible para proyectos de consultoría, implementaciones y posiciones full-time en seguridad de redes y cloud.</p>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <input type="text" placeholder="Nombre" required aria-label="Nombre" />
+          <input type="email" placeholder="Email" required aria-label="Email" />
+        </div>
+        <textarea placeholder="Mensaje" rows="5" required aria-label="Mensaje"></textarea>
+        <button type="submit" class="btn-primary">Enviar mensaje</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="logo">bpe<span class="accent">//</span>sec</span>
+    <p>Berenice Pérez &mdash; Network &amp; Cloud Security Engineer &mdash; 2026</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
